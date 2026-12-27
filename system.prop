@@ -18,3 +18,7 @@ persist.dbg.wfc_avail_ovr=1
 # LMKD
 ro.config.low_ram=false
 ro.lmk.log_stats=true
+# Infinity X About Phone Definitions
+ro.product.marketname=Realme 6
+ro.infinity.soc=MediaTek Helio G90T
+ro.infinity.camera=64MP + 8MP + 2MP + 2MP
